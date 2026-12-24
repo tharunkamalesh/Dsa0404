@@ -1,0 +1,13 @@
+import numpy as np
+
+sales_data = np.array([
+    [100, 120, 110],   # Product 1
+    [200, 210, 190],   # Product 2
+    [150, 160, 140]    # Product 3
+])
+
+product_averages = np.mean(sales_data, axis=1)   # average of each row
+overall_average = np.mean(sales_data)            # average of all values
+
+print("Average price per product:", product_averages)
+print(f"Overall average price: {overall_average:.2f}")
